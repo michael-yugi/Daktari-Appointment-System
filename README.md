@@ -2,16 +2,6 @@
 
 A single-clinic appointment MVP with a clinic dashboard, doctor workspace, and patient portal.
 
-## Run locally
-
-Requires Python 3.10 or newer. The app uses only the Python standard library.
-
-```powershell
-python server.py
-```
-
-Open <http://127.0.0.1:8000>. SQLite data is created outside the synced project folder: `%LOCALAPPDATA%\Daktari\daktari.sqlite3` on Windows or `~/.local/share/Daktari/daktari.sqlite3` elsewhere. Set `DAKTARI_DB` to choose another path.
-
 ## Demo accounts
 
 | Role | Email | Password |
